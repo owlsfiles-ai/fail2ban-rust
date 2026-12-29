@@ -1,0 +1,15 @@
+[package]
+name = "fail2ban-rust"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-or-later"
+description = "Original Rust reimplementation of the Fail2ban SSH jail kernel: log analysis and dry-run ban plans (no firewall execution)"
+readme = "README.md"
+
+[[bin]]
+name = "fail2ban-rust"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+strip = true
